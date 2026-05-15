@@ -1,0 +1,4 @@
+xlwings
+pywin32
+comtypes
+customtkinter

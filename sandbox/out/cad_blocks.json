@@ -1,0 +1,407 @@
+[
+  {
+    "name": "PANEL",
+    "handle": "1306",
+    "insertion_point": [
+      83786.38694972597,
+      48003.4291165412,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "STT": "BLOCK LOCATION",
+      "NAME": "DB-B16",
+      "VI_TRI": "",
+      "LOCATION": ""
+    }
+  },
+  {
+    "name": "MCB",
+    "handle": "130E",
+    "insertion_point": [
+      83786.38664441317,
+      48003.42882112329,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "LINE": "L16",
+      "CONG_NANG": "C\u1ea4P NGU\u1ed2N CHO CHI\u1ebeU S\u00c1NG",
+      "CONG_NANG_TA": "POWER SUPPLY FOR LIGHTING",
+      "FULL": "415",
+      "R": "415",
+      "Y": "",
+      "B": "",
+      "CUR": "16.8",
+      "TYPE": "MCB",
+      "POLE": "16P",
+      "TRIP": "31A",
+      "BREAK": "21kA",
+      "PHASE": "17x(1Cx2.5) Cu/PVC",
+      "CONDUCTOR": "(16Cx2.5) Cu/PVC",
+      "INSTALLATION": "IN PVC CONDUIT D35"
+    }
+  },
+  {
+    "name": "MCB",
+    "handle": "1A70",
+    "insertion_point": [
+      83786.38664870625,
+      47003.035725962625,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "LINE": "L17",
+      "CONG_NANG": "C\u1ea4P NGU\u1ed2N CHO CHI\u1ebeU S\u00c1NG",
+      "CONG_NANG_TA": "POWER SUPPLY FOR LIGHTING",
+      "FULL": "416",
+      "R": "416",
+      "Y": "",
+      "B": "",
+      "CUR": "17.8",
+      "TYPE": "MCB",
+      "POLE": "17P",
+      "TRIP": "32A",
+      "BREAK": "22kA",
+      "PHASE": "18x(1Cx2.5) Cu/PVC",
+      "CONDUCTOR": "(17Cx2.5) Cu/PVC",
+      "INSTALLATION": "IN PVC CONDUIT D36"
+    }
+  },
+  {
+    "name": "MCB",
+    "handle": "1AA7",
+    "insertion_point": [
+      83786.38664441317,
+      46002.64263080196,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "LINE": "L17",
+      "CONG_NANG": "C\u1ea4P NGU\u1ed2N CHO CHI\u1ebeU S\u00c1NG",
+      "CONG_NANG_TA": "POWER SUPPLY FOR LIGHTING",
+      "FULL": "416",
+      "R": "416",
+      "Y": "",
+      "B": "",
+      "CUR": "17.8",
+      "TYPE": "MCB",
+      "POLE": "17P",
+      "TRIP": "32A",
+      "BREAK": "22kA",
+      "PHASE": "18x(1Cx2.5) Cu/PVC",
+      "CONDUCTOR": "(17Cx2.5) Cu/PVC",
+      "INSTALLATION": "IN PVC CONDUIT D36"
+    }
+  },
+  {
+    "name": "MCB",
+    "handle": "1AB8",
+    "insertion_point": [
+      83786.38664441317,
+      45002.24953564129,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "LINE": "L17",
+      "CONG_NANG": "C\u1ea4P NGU\u1ed2N CHO CHI\u1ebeU S\u00c1NG",
+      "CONG_NANG_TA": "POWER SUPPLY FOR LIGHTING",
+      "FULL": "416",
+      "R": "416",
+      "Y": "",
+      "B": "",
+      "CUR": "17.8",
+      "TYPE": "MCB",
+      "POLE": "17P",
+      "TRIP": "32A",
+      "BREAK": "22kA",
+      "PHASE": "18x(1Cx2.5) Cu/PVC",
+      "CONDUCTOR": "(17Cx2.5) Cu/PVC",
+      "INSTALLATION": "IN PVC CONDUIT D36"
+    }
+  },
+  {
+    "name": "MCB",
+    "handle": "1AD0",
+    "insertion_point": [
+      83786.38664441317,
+      44001.856440480624,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "LINE": "L17",
+      "CONG_NANG": "C\u1ea4P NGU\u1ed2N CHO CHI\u1ebeU S\u00c1NG",
+      "CONG_NANG_TA": "POWER SUPPLY FOR LIGHTING",
+      "FULL": "416",
+      "R": "416",
+      "Y": "",
+      "B": "",
+      "CUR": "17.8",
+      "TYPE": "MCB",
+      "POLE": "17P",
+      "TRIP": "32A",
+      "BREAK": "22kA",
+      "PHASE": "18x(1Cx2.5) Cu/PVC",
+      "CONDUCTOR": "(17Cx2.5) Cu/PVC",
+      "INSTALLATION": "IN PVC CONDUIT D36"
+    }
+  },
+  {
+    "name": "MCB",
+    "handle": "1AE1",
+    "insertion_point": [
+      83786.38664441317,
+      43001.46334531996,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "LINE": "L17",
+      "CONG_NANG": "C\u1ea4P NGU\u1ed2N CHO CHI\u1ebeU S\u00c1NG",
+      "CONG_NANG_TA": "POWER SUPPLY FOR LIGHTING",
+      "FULL": "416",
+      "R": "416",
+      "Y": "",
+      "B": "",
+      "CUR": "17.8",
+      "TYPE": "MCB",
+      "POLE": "17P",
+      "TRIP": "32A",
+      "BREAK": "22kA",
+      "PHASE": "18x(1Cx2.5) Cu/PVC",
+      "CONDUCTOR": "(17Cx2.5) Cu/PVC",
+      "INSTALLATION": "IN PVC CONDUIT D36"
+    }
+  },
+  {
+    "name": "MCB",
+    "handle": "1AF2",
+    "insertion_point": [
+      83786.38664441317,
+      42001.07025015929,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "LINE": "L17",
+      "CONG_NANG": "C\u1ea4P NGU\u1ed2N CHO CHI\u1ebeU S\u00c1NG",
+      "CONG_NANG_TA": "POWER SUPPLY FOR LIGHTING",
+      "FULL": "416",
+      "R": "416",
+      "Y": "",
+      "B": "",
+      "CUR": "17.8",
+      "TYPE": "MCB",
+      "POLE": "17P",
+      "TRIP": "32A",
+      "BREAK": "22kA",
+      "PHASE": "18x(1Cx2.5) Cu/PVC",
+      "CONDUCTOR": "(17Cx2.5) Cu/PVC",
+      "INSTALLATION": "IN PVC CONDUIT D36"
+    }
+  },
+  {
+    "name": "MCB",
+    "handle": "1B03",
+    "insertion_point": [
+      83786.38664441317,
+      41000.67715499862,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "LINE": "L17",
+      "CONG_NANG": "C\u1ea4P NGU\u1ed2N CHO CHI\u1ebeU S\u00c1NG",
+      "CONG_NANG_TA": "POWER SUPPLY FOR LIGHTING",
+      "FULL": "416",
+      "R": "416",
+      "Y": "",
+      "B": "",
+      "CUR": "17.8",
+      "TYPE": "MCB",
+      "POLE": "17P",
+      "TRIP": "32A",
+      "BREAK": "22kA",
+      "PHASE": "18x(1Cx2.5) Cu/PVC",
+      "CONDUCTOR": "(17Cx2.5) Cu/PVC",
+      "INSTALLATION": "IN PVC CONDUIT D36"
+    }
+  },
+  {
+    "name": "MCB",
+    "handle": "1B14",
+    "insertion_point": [
+      83786.38664441317,
+      40000.284059837955,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "LINE": "L17",
+      "CONG_NANG": "C\u1ea4P NGU\u1ed2N CHO CHI\u1ebeU S\u00c1NG",
+      "CONG_NANG_TA": "POWER SUPPLY FOR LIGHTING",
+      "FULL": "416",
+      "R": "416",
+      "Y": "",
+      "B": "",
+      "CUR": "17.8",
+      "TYPE": "MCB",
+      "POLE": "17P",
+      "TRIP": "32A",
+      "BREAK": "22kA",
+      "PHASE": "18x(1Cx2.5) Cu/PVC",
+      "CONDUCTOR": "(17Cx2.5) Cu/PVC",
+      "INSTALLATION": "IN PVC CONDUIT D36"
+    }
+  },
+  {
+    "name": "MCB",
+    "handle": "1B25",
+    "insertion_point": [
+      83786.38664441317,
+      38999.89096467729,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "LINE": "L17",
+      "CONG_NANG": "C\u1ea4P NGU\u1ed2N CHO CHI\u1ebeU S\u00c1NG",
+      "CONG_NANG_TA": "POWER SUPPLY FOR LIGHTING",
+      "FULL": "416",
+      "R": "416",
+      "Y": "",
+      "B": "",
+      "CUR": "17.8",
+      "TYPE": "MCB",
+      "POLE": "17P",
+      "TRIP": "32A",
+      "BREAK": "22kA",
+      "PHASE": "18x(1Cx2.5) Cu/PVC",
+      "CONDUCTOR": "(17Cx2.5) Cu/PVC",
+      "INSTALLATION": "IN PVC CONDUIT D36"
+    }
+  },
+  {
+    "name": "MCB",
+    "handle": "1B36",
+    "insertion_point": [
+      83786.38664441317,
+      37999.49786951662,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "LINE": "L17",
+      "CONG_NANG": "C\u1ea4P NGU\u1ed2N CHO CHI\u1ebeU S\u00c1NG",
+      "CONG_NANG_TA": "POWER SUPPLY FOR LIGHTING",
+      "FULL": "416",
+      "R": "416",
+      "Y": "",
+      "B": "",
+      "CUR": "17.8",
+      "TYPE": "MCB",
+      "POLE": "17P",
+      "TRIP": "32A",
+      "BREAK": "22kA",
+      "PHASE": "18x(1Cx2.5) Cu/PVC",
+      "CONDUCTOR": "(17Cx2.5) Cu/PVC",
+      "INSTALLATION": "IN PVC CONDUIT D36"
+    }
+  },
+  {
+    "name": "MCB",
+    "handle": "1B47",
+    "insertion_point": [
+      83786.38664441317,
+      36999.104774355954,
+      0.0
+    ],
+    "rotation": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attributes": {
+      "LINE": "L17",
+      "CONG_NANG": "C\u1ea4P NGU\u1ed2N CHO CHI\u1ebeU S\u00c1NG",
+      "CONG_NANG_TA": "POWER SUPPLY FOR LIGHTING",
+      "FULL": "416",
+      "R": "416",
+      "Y": "",
+      "B": "",
+      "CUR": "17.8",
+      "TYPE": "MCB",
+      "POLE": "17P",
+      "TRIP": "32A",
+      "BREAK": "22kA",
+      "PHASE": "18x(1Cx2.5) Cu/PVC",
+      "CONDUCTOR": "(17Cx2.5) Cu/PVC",
+      "INSTALLATION": "IN PVC CONDUIT D36"
+    }
+  }
+]

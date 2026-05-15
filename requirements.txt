@@ -1,0 +1,9 @@
+openpyxl
+pandas
+ezdxf
+pyautocad
+pytest
+customtkinter
+xlwings
+pywin32
+comtypes
